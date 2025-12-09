@@ -1,0 +1,208 @@
+/* Подключение шрифта Heebo */
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap');
+
+:root {
+  --primary: #21243D;
+  --secondary: #8695A4;
+  --accent: #FF6464;
+  --bg-light: #EDF7FA;
+}
+
+body {
+  margin: 0;
+  font-family: 'Heebo', sans-serif;
+  color: var(--primary);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 20px 0;
+}
+.nav-link {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 20px;
+}
+.nav-link.active {
+  color: var(--accent);
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0 60px;
+}
+.hero-text {
+  max-width: 500px;
+}
+.hero-text h1 {
+  font-size: 44px;
+  line-height: 60px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 2px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.hero-img img {
+  width: 243px;
+  height: 243px;
+  border-radius: 50%;
+  box-shadow: -10px 10px 0px #EDF7FA;
+}
+
+/* Recent Posts */
+.recent-posts-section {
+  background: var(--bg-light);
+  padding: 20px 0 40px;
+}
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+.posts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.post-card h4 {
+  font-size: 26px;
+  margin: 0 0 15px;
+}
+.post-meta {
+  color: var(--primary);
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #000; /* simplified separator */
+  display: inline-block;
+  border-bottom: none;
+  position: relative;
+}
+.post-meta::after {
+  content: '|';
+  margin: 0 10px;
+}
+
+/* Works List */
+.works-list {
+  margin-top: 30px;
+}
+.work-item {
+  display: flex;
+  border-bottom: 1px solid #E0E0E0;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+  align-items: flex-start;
+}
+.work-thumb {
+  width: 246px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 20px;
+}
+.work-info h2 {
+  margin: 0 0 15px;
+}
+.work-info h2 a {
+  text-decoration: none;
+  color: var(--primary);
+  font-size: 30px;
+  font-weight: 700;
+}
+.work-badges {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+.year-badge {
+  background: #142850;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 16px;
+  font-weight: 900;
+  font-size: 16px;
+  margin-right: 20px;
+}
+.category-text {
+  color: var(--secondary);
+  font-size: 20px;
+}
+
+/* Detail Page */
+.work-detail-page {
+  max-width: 680px; /* узкий контейнер для чтения */
+}
+.detail-title {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+.year-badge-red {
+  background: var(--accent);
+  color: white;
+  padding: 2px 10px;
+  border-radius: 16px;
+  font-weight: 900;
+  font-size: 16px;
+  margin-right: 20px;
+}
+.detail-main-img, .detail-img {
+  width: 100%;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+.detail-h1 { font-size: 28px; margin-top: 30px; }
+.detail-h2 { font-size: 24px; margin-top: 20px; }
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  color: var(--primary);
+}
+.socials i {
+  margin: 0 15px;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media(max-width: 768px) {
+  .hero { flex-direction: column-reverse; text-align: center; }
+  .posts-grid { grid-template-columns: 1fr; }
+  .work-item { flex-direction: column; }
+  .work-thumb { width: 100%; height: auto; margin-bottom: 20px;}
+  .nav { justify-content: center; }
+}
